@@ -1,0 +1,11 @@
+# Keep real student information and migration outputs local.
+/private/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.pytest_cache/
+.DS_Store
+Thumbs.db
